@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="A little corner of the internet, made for Riel.">
-  <title>my improbable certainty, riel</title>
+  <title>My Improbable Certainty, Riel</title>
 
   <style>
     :root {
@@ -200,16 +200,25 @@
     <h1>my improbable certainty,<br>riel.</h1>
 
     <p class="subtitle">
-  1 Corinthians 13:4 — Love is patient, love is kind.
+  1 Corinthians 13:4 — Love is patient, love is kind
 </p>
 
-    <button class="music-button" id="musicButton">
-      ♫ Play our song
+   
+<div class="music-player">
+    <button id="musicButton" class="music-button" onclick="toggleMusic()">
+        <span id="musicIcon">♫</span>
+        <span id="musicLabel">Play our song</span>
     </button>
 
+    <p class="song-caption">
+        Edwin McCain — I'll Be
+    </p>
+
     <audio id="backgroundMusic" loop>
-      <source src="music.mp3" type="audio/mpeg">
+        <source src="music.mp3" type="audio/mpeg">
     </audio>
+</div>
+
   </header>
 
   <svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none">
@@ -252,24 +261,31 @@
     lia loves you more than you will ever know
   </footer>
 
-  <script>
-    const music = document.getElementById("backgroundMusic");
-    const button = document.getElementById("musicButton");
+ 
+<script>
+const backgroundMusic = document.getElementById("backgroundMusic");
+const musicButton = document.getElementById("musicButton");
+const musicIcon = document.getElementById("musicIcon");
+const musicLabel = document.getElementById("musicLabel");
 
-    button.addEventListener("click", async () => {
-      if (music.paused) {
-        try {
-          await music.play();
-          button.textContent = "Ⅱ Pause our song";
-        } catch (error) {
-          button.textContent = "Music file not found";
-        }
-      } else {
-        music.pause();
-        button.textContent = "♫ Play our song";
-      }
-    });
-  </script>
+function toggleMusic() {
+    if (backgroundMusic.paused) {
+        backgroundMusic.play().then(() => {
+            musicLabel.textContent = "Pause our song";
+            musicIcon.textContent = "♫";
+            musicButton.classList.add("playing");
+        }).catch(() => {
+            musicLabel.textContent = "Unable to play";
+        });
+    } else {
+        backgroundMusic.pause();
+        musicLabel.textContent = "Play our song";
+        musicIcon.textContent = "♫";
+        musicButton.classList.remove("playing");
+    }
+}
+</script>
+
 
 </body>
 </html>
