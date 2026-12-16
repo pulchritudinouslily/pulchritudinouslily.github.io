@@ -1,1 +1,276 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A little corner of the internet, made for Riel.">
+  <title>my improbable certainty, riel</title>
+
+  <style>
+    :root {
+      --background: #f3f8fd;
+      --white: #ffffff;
+      --light-blue: #dceafa;
+      --blue: #7da9d8;
+      --deep-blue: #315b88;
+      --navy: #203c5b;
+      --text: #536b83;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Georgia, serif;
+      background: var(--background);
+      color: var(--navy);
+      line-height: 1.8;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 25px 15px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: var(--deep-blue);
+      text-decoration: none;
+      font-family: Arial, sans-serif;
+      font-size: 12px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    nav a:hover {
+      color: var(--blue);
+    }
+
+    header {
+      min-height: 78vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 60px 20px 30px;
+      animation: appear 1.5s ease;
+    }
+
+    .small-title {
+      color: var(--blue);
+      font-family: Arial, sans-serif;
+      font-size: 11px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      margin-bottom: 25px;
+    }
+
+    h1 {
+      font-size: clamp(38px, 7vw, 72px);
+      font-weight: normal;
+      line-height: 1.2;
+      max-width: 850px;
+    }
+
+    .subtitle {
+      margin-top: 22px;
+      color: var(--text);
+      font-size: 16px;
+      font-style: italic;
+    }
+
+    .wave {
+      display: block;
+      width: 100%;
+      height: 100px;
+      margin-top: 20px;
+    }
+
+    section {
+      max-width: 850px;
+      margin: auto;
+      padding: 75px 25px;
+      text-align: center;
+    }
+
+    h2 {
+      font-size: 32px;
+      font-weight: normal;
+      margin-bottom: 25px;
+      color: var(--deep-blue);
+    }
+
+    section p {
+      color: var(--text);
+      font-size: 16px;
+    }
+
+    .letter-card, .journal-card {
+      background: var(--white);
+      border: 1px solid var(--light-blue);
+      border-radius: 12px;
+      padding: 35px;
+      margin: 20px auto;
+      max-width: 600px;
+    }
+
+    .journal-card h3 {
+      font-weight: normal;
+      color: var(--deep-blue);
+      margin-bottom: 10px;
+    }
+
+    .music-button {
+      background: var(--deep-blue);
+      color: white;
+      border: none;
+      border-radius: 30px;
+      padding: 13px 25px;
+      cursor: pointer;
+      font-size: 13px;
+      letter-spacing: 1px;
+      margin-top: 25px;
+    }
+
+    .music-button:hover {
+      background: var(--blue);
+    }
+
+    footer {
+      text-align: center;
+      padding: 35px 15px;
+      color: var(--blue);
+      font-size: 13px;
+    }
+
+    .reveal {
+      animation: appear 1.3s ease both;
+    }
+
+    @keyframes appear {
+      from {
+        opacity: 0;
+        transform: translateY(15px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 600px) {
+      nav {
+        gap: 17px;
+      }
+
+      section {
+        padding: 55px 20px;
+      }
+
+      .letter-card, .journal-card {
+        padding: 25px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#letters">Letters</a>
+    <a href="#journal">Journal</a>
+    <a href="#archive">Archive</a>
+  </nav>
+
+  <header id="home">
+    <p class="small-title">a little place on the internet</p>
+
+    <h1>my improbable certainty,<br>riel.</h1>
+
+    <p class="subtitle">
+      A little corner of the internet, made of words that matter.
+    </p>
+
+    <button class="music-button" id="musicButton">
+      ♫ Play our song
+    </button>
+
+    <audio id="backgroundMusic" loop>
+      <source src="music.mp3" type="audio/mpeg">
+    </audio>
+  </header>
+
+  <svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none">
+    <path d="M0,60 C240,120 480,0 720,60 C960,120 1200,0 1440,60 L1440,120 L0,120 Z"
+      fill="#dceafa"/>
+  </svg>
+
+  <section id="letters" class="reveal">
+    <h2>Letters</h2>
+    <div class="letter-card">
+      <p>For the one this was made for.</p>
+      <p style="margin-top:15px; font-style:italic;">
+        A letter is waiting to be written.
+      </p>
+    </div>
+  </section>
+
+  <section id="journal" class="reveal">
+    <h2>Journal</h2>
+
+    <div class="journal-card">
+      <h3>Little thoughts</h3>
+      <p>Some things are better kept in words.</p>
+    </div>
+
+    <div class="journal-card">
+      <h3>On certain things</h3>
+      <p>For moments I never want to forget.</p>
+    </div>
+  </section>
+
+  <section id="archive" class="reveal">
+    <h2>Archive</h2>
+    <p>
+      Letters, little thoughts, and everything worth keeping.
+    </p>
+  </section>
+
+  <footer>
+    made with love, for riel.
+  </footer>
+
+  <script>
+    const music = document.getElementById("backgroundMusic");
+    const button = document.getElementById("musicButton");
+
+    button.addEventListener("click", async () => {
+      if (music.paused) {
+        try {
+          await music.play();
+          button.textContent = "Ⅱ Pause our song";
+        } catch (error) {
+          button.textContent = "Music file not found";
+        }
+      } else {
+        music.pause();
+        button.textContent = "♫ Play our song";
+      }
+    });
+  </script>
+
+</body>
+</html>
+
