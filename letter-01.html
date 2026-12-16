@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Letter 001 | Epistles</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f3f8fd;
+            color: #203c5b;
+            font-family: Georgia, serif;
+            min-height: 100vh;
+            padding: 30px 20px;
+        }
+
+        nav {
+            max-width: 850px;
+            margin: 10px auto 80px;
+            display: flex;
+            justify-content: space-between;
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+            letter-spacing: 2px;
+        }
+
+        a {
+            color: #547ba5;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: #203c5b;
+        }
+
+        main {
+            max-width: 650px;
+            margin: auto;
+            animation: appear 1s ease;
+        }
+
+        .number {
+            font-family: Arial, sans-serif;
+            font-size: 11px;
+            letter-spacing: 4px;
+            color: #7da9d8;
+            text-transform: uppercase;
+            margin-bottom: 25px;
+        }
+
+        h1 {
+            font-size: clamp(35px, 7vw, 55px);
+            font-weight: normal;
+            line-height: 1.2;
+            margin-bottom: 15px;
+        }
+
+        .date {
+            font-family: Arial, sans-serif;
+            font-size: 11px;
+            color: #96a9bd;
+            letter-spacing: 2px;
+            margin-bottom: 45px;
+        }
+
+        .line {
+            width: 45px;
+            height: 1px;
+            background: #7da9d8;
+            margin-bottom: 40px;
+        }
+
+        .letter {
+            font-size: 17px;
+            line-height: 2;
+            color: #536b83;
+            white-space: pre-line;
+        }
+
+        .signature {
+            margin-top: 55px;
+            font-style: italic;
+            font-size: 19px;
+            color: #315b88;
+        }
+
+        footer {
+            max-width: 650px;
+            margin: 100px auto 20px;
+            font-family: Arial, sans-serif;
+            font-size: 11px;
+            letter-spacing: 2px;
+        }
+
+        @keyframes appear {
+            from {
+                opacity: 0;
+                transform: translateY(12px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <a href="index.html">PRELUDE</a>
+        <a href="letters.html">BACK TO EPISTLES</a>
+    </nav>
+
+    <main>
+        <p class="number">Epistle No. 001</p>
+
+        <h1>The first of many</h1>
+
+        <p class="date">A LETTER, WRITTEN WITH INTENTION</p>
+
+        <div class="line"></div>
+
+        <div class="letter">
+Dear Riel,
+
+Write your letter here.
+
+Replace this text with your own words. You can make it as long as you want.
+        </div>
+
+        <p class="signature">With affection,</p>
+    </main>
+
+    <footer>
+        <a href="letters.html">← RETURN TO THE COLLECTION</a>
+    </footer>
+
+</body>
+</html>
