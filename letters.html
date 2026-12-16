@@ -1,0 +1,301 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Epistles | The Quiet Constant</title>
+
+    <style>
+        :root {
+            --background: #f3f8fd;
+            --white: #ffffff;
+            --light-blue: #e4eef8;
+            --blue: #7da9d8;
+            --deep-blue: #315b88;
+            --navy: #203c5b;
+            --text: #657b93;
+            --muted: #96a9bd;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: var(--background);
+            color: var(--text);
+            font-family: Georgia, serif;
+            min-height: 100vh;
+        }
+
+        header {
+            padding: 30px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #e1eaf3;
+        }
+
+        .brand {
+            color: var(--deep-blue);
+            text-decoration: none;
+            font-size: 12px;
+            letter-spacing: 2px;
+        }
+
+        nav {
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text);
+            font-family: Arial, sans-serif;
+            font-size: 10px;
+            letter-spacing: 1.5px;
+            transition: color 0.3s;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: var(--deep-blue);
+        }
+
+        .intro {
+            text-align: center;
+            padding: 95px 20px 65px;
+            animation: appear 1s ease;
+        }
+
+        .eyebrow {
+            color: var(--blue);
+            font-family: Arial, sans-serif;
+            font-size: 10px;
+            letter-spacing: 3px;
+            margin-bottom: 22px;
+        }
+
+        h1 {
+            color: var(--navy);
+            font-size: clamp(45px, 8vw, 72px);
+            font-weight: normal;
+            font-style: italic;
+        }
+
+        .description {
+            margin-top: 18px;
+            font-size: 13px;
+            line-height: 2;
+            color: var(--text);
+        }
+
+        .line {
+            width: 45px;
+            height: 1px;
+            background: var(--blue);
+            margin: 30px auto 0;
+        }
+
+        .collection {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 0 22px 100px;
+        }
+
+        .collection-heading {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 18px;
+            font-family: Arial, sans-serif;
+            font-size: 10px;
+            letter-spacing: 2px;
+            color: var(--muted);
+        }
+
+        .letter-card {
+            display: block;
+            text-decoration: none;
+            background: var(--white);
+            border: 1px solid #e3ebf4;
+            padding: 28px 30px;
+            margin-bottom: 14px;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .letter-card:hover {
+            border-color: #b5cbe1;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(49, 91, 136, 0.06);
+        }
+
+        .letter-number {
+            font-family: Arial, sans-serif;
+            font-size: 9px;
+            letter-spacing: 2px;
+            color: var(--blue);
+            margin-bottom: 13px;
+        }
+
+        .letter-title {
+            color: var(--navy);
+            font-size: 24px;
+            font-weight: normal;
+            margin-bottom: 9px;
+        }
+
+        .letter-description {
+            color: var(--muted);
+            font-size: 12px;
+            line-height: 1.8;
+        }
+
+        .open-link {
+            display: block;
+            text-align: right;
+            margin-top: 17px;
+            color: var(--deep-blue);
+            font-family: Arial, sans-serif;
+            font-size: 9px;
+            letter-spacing: 1.5px;
+        }
+
+        .end-note {
+            text-align: center;
+            margin-top: 55px;
+            color: var(--muted);
+            font-family: Arial, sans-serif;
+            font-size: 9px;
+            letter-spacing: 3px;
+        }
+
+        footer {
+            border-top: 1px solid #e1eaf3;
+            padding: 25px;
+            text-align: center;
+            color: var(--muted);
+            font-family: Arial, sans-serif;
+            font-size: 9px;
+            letter-spacing: 2px;
+        }
+
+        @keyframes appear {
+            from {
+                opacity: 0;
+                transform: translateY(12px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav {
+                justify-content: center;
+                gap: 17px;
+            }
+
+            .intro {
+                padding-top: 75px;
+            }
+
+            .letter-card {
+                padding: 24px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html" class="brand">
+            THE QUIET CONSTANT
+        </a>
+
+        <nav>
+            <a href="index.html">PRELUDE</a>
+            <a href="letters.html" class="active">EPISTLES</a>
+            <a href="journal.html">MÉMOIRES</a>
+            <a href="archive.html">VESTIGES</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="intro">
+            <p class="eyebrow">A COLLECTION OF WRITTEN THOUGHTS</p>
+
+            <h1>Epistles</h1>
+
+            <p class="description">
+                Made for someone worth writing about.
+                <br>
+                A letter is only a beginning.
+            </p>
+
+            <div class="line"></div>
+        </section>
+
+        <section class="collection">
+
+            <div class="collection-heading">
+                <span>THE LETTERS</span>
+                <span>001 — 003</span>
+            </div>
+
+            <!-- LETTER 001 -->
+            <a href="letter-01.html" class="letter-card">
+                <p class="letter-number">LETTER NO. 001</p>
+                <h2 class="letter-title">The first of many</h2>
+                <p class="letter-description">
+                    A few words to begin with.
+                </p>
+                <span class="open-link">OPEN LETTER ↗</span>
+            </a>
+
+            <!-- LETTER 002 -->
+            <a href="letter-02.html" class="letter-card">
+                <p class="letter-number">LETTER NO. 002</p>
+                <h2 class="letter-title">Things left unsaid</h2>
+                <p class="letter-description">
+                    For everything between the lines.
+                </p>
+                <span class="open-link">OPEN LETTER ↗</span>
+            </a>
+
+            <!-- LETTER 003 -->
+            <a href="letter-03.html" class="letter-card">
+                <p class="letter-number">LETTER NO. 003</p>
+                <h2 class="letter-title">On certain things</h2>
+                <p class="letter-description">
+                    A thought worth putting into words.
+                </p>
+                <span class="open-link">OPEN LETTER ↗</span>
+            </a>
+
+            <p class="end-note">END OF COLLECTION</p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        A PERSONAL COLLECTION · MADE WITH CARE
+    </footer>
+
+</body>
+</html>
